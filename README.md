@@ -33,7 +33,7 @@ Passionate about developing reliable embedded systems and continuously improving
 | Embedded Software | Hardware & Applications |
 | :--- | :--- |
 | Firmware Development | Industrial Automation |
-| Real-Time Systems | Automotive Electronics |
+| Real-Time Operating Systems (RTOS) | Automotive Electronics |
 | Embedded Linux | |
 
 ## Education
