@@ -34,7 +34,7 @@ Passionate about developing reliable embedded systems and continuously improving
 | :--- | :--- |
 | Firmware Development | Industrial Automation |
 | Real-Time Systems | Automotive Electronics |
-| Embedded Linux | PCB Design |
+| Embedded Linux | |
 
 ## Education
 
