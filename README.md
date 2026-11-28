@@ -14,10 +14,10 @@ Passionate about developing reliable embedded systems and continuously improving
 
 | Category | Skills |
 | :--- | :--- |
-| Programming Languages | C, Embedded C, Verilog (Basic) |
-| Hardware Platforms | STM32, ESP32, Arduino, ARM LPC, Raspberry Pi, FPGA |
-| Communication Protocols | UART, SPI, I2C, Wi-Fi, Bluetooth, ESP-NOW, HTTP |
-| Development Tools | STM32CubeIDE, Keil µVision, Arduino IDE, STM32CubeProgrammer, EasyEDA, GOWIN, Wokwi, GitHub |
+| Programming Languages | C, Embedded C |
+| Hardware Platforms | STM32, ESP32, Arduino, Raspberry Pi |
+| Communication Protocols | UART, SPI, I2C, Wi-Fi, Bluetooth, ESP-NOW |
+| Development Tools | Keil µVision, Arduino IDE, STM32CubeProgrammer, Raspberry Pi Imager, PuTTY, GitHub |
 
 ## Core Competencies
 
