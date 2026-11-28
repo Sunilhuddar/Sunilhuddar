@@ -1,6 +1,7 @@
 <h1 align="center">Sunil Huddar</h1>
 <h3 align="center">Embedded Systems &amp; Firmware Engineering</h3>
 <p align="center">Embedded C | Microcontrollers | Firmware | IoT</p>
+<p align="center"><a href="https://www.linkedin.com/in/sunil-huddar">LinkedIn | Sunil Huddar</a></p>
 
 ---
 
