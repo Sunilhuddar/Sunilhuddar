@@ -1,23 +1,27 @@
-<h1 align="center">Sunil Huddar</h1>
-<h3 align="center">Embedded Systems &amp; Firmware Engineering</h3>
-<p align="center">Embedded C | Microcontrollers | Firmware | IoT</p>
-<p align="center"><a href="https://www.linkedin.com/in/sunil-huddar">LinkedIn | Sunil Huddar</a></p>
+# Sunil Huddar
+
+**Embedded Systems & Firmware Engineer | ECE Graduate**
+
+Embedded C | STM32 | ESP32 | Microcontrollers | UART | SPI | I2C
+
+[LinkedIn | Sunil Huddar](https://www.linkedin.com/in/sunil-huddar)
 
 ---
 
-## Professional Overview
+## About Me
 
-Electronics and Communication Engineering graduate with practical experience in microcontroller programming, peripheral interfacing, communication protocols and hardware debugging.
+Electronics and Communication Engineering graduate with practical experience in embedded firmware development, microcontroller programming, peripheral interfacing and hardware debugging.
 
-Focused on embedded firmware development, hardware-software integration and reliable embedded system solutions.
+Interested in developing reliable embedded systems through hardware-software integration, communication protocols and systematic troubleshooting.
 
 ## Technical Skills
 
 | Category | Technologies and Tools |
-| :--- | :--- |
+|---|---|
 | Programming | C, Embedded C |
-| Hardware Platforms | STM32, ESP32, Arduino, Raspberry Pi |
-| Serial Interfaces | UART, SPI, I2C |
+| Microcontrollers | STM32, ESP32, Arduino |
+| Computing Platforms | Raspberry Pi |
+| Communication Protocols | UART, SPI, I2C |
 | Wireless Communication | Wi-Fi, Bluetooth, ESP-NOW |
 | Development Tools | Arduino IDE, STM32CubeProgrammer |
 | System Utilities | Raspberry Pi Imager, PuTTY |
@@ -25,16 +29,17 @@ Focused on embedded firmware development, hardware-software integration and reli
 
 ## Core Engineering Competencies
 
-- Microcontroller Firmware Development
-- Sensor and Actuator Interfacing
-- Peripheral Configuration and Communication
+- Embedded Firmware Development
+- Microcontroller Programming
+- Peripheral Configuration and Interfacing
+- Sensor and Actuator Integration
 - Hardware-Software Integration
-- System Debugging and Troubleshooting
+- Embedded System Debugging and Troubleshooting
 - IoT System Development
 
 ## Areas of Interest
 
-- Embedded Firmware
+- Embedded Firmware Engineering
 - Real-Time Operating Systems (RTOS)
 - Embedded Linux
 - Industrial Automation
@@ -42,15 +47,18 @@ Focused on embedded firmware development, hardware-software integration and reli
 
 ## Education
 
-**Bachelor of Engineering (B.E.)**  
-Electronics and Communication Engineering  
-[VSM's Somashekhar R. Kothiwale Institute of Technology (VSMSRKIT)](https://www.vsmsrkit.edu.in/)  
+**Bachelor of Engineering (B.E.)**
+
+Electronics and Communication Engineering
+
+[VSM's Somashekhar R. Kothiwale Institute of Technology (VSMSRKIT)](https://www.vsmsrkit.edu.in/)
+
 Nipani, Karnataka, India
 
-## Career Focus
+## Career Objective
 
-Seeking entry-level opportunities in embedded systems and firmware engineering, with a focus on developing reliable firmware, solving engineering challenges and contributing to product development.
+Seeking an entry-level Embedded Systems or Firmware Engineer position to apply my technical knowledge, develop reliable firmware, solve hardware and software challenges, and contribute to embedded product development.
 
 ---
 
-<p align="center"><em>Continuous Learning | Practical Engineering | Technical Excellence</em></p>
+*Continuous Learning | Practical Engineering | Technical Excellence*
