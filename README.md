@@ -1,4 +1,4 @@
-# Sunil Huddar
+# Embedded Core Hub
 
 **Embedded Systems & Firmware Engineer | ECE Graduate**
 
