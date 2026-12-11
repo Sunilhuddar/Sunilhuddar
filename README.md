@@ -8,6 +8,16 @@ Embedded C | STM32 | ESP32 | Microcontrollers | UART | SPI | I2C
 
 ---
 
+## Founder & Developer
+
+Embedded Core Hub is an independent technical platform founded and managed by Sunil Huddar.
+
+Focused on Embedded Systems, Firmware Development, Electronics and IoT.
+
+- Founder: Sunil Huddar
+- [LinkedIn Profile](https://www.linkedin.com/in/sunil-huddar)
+- [Official Website](https://embeddedcorehub.blogspot.com)
+
 ## About Me
 
 Electronics and Communication Engineering graduate with practical experience in embedded firmware development, microcontroller programming, peripheral interfacing and hardware debugging.
